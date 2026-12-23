@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Swift build products
+.build/
+.build-*/
+.swiftpm/
+
+# `swift package edit`
+Packages/
+
+# A library: its sites choose the versions, and CI tests the newest Skerry
+Package.resolved
