@@ -18,12 +18,12 @@ On Debian or Ubuntu, with the plugin that AVIF needs:
 apt-get install -y --no-install-recommends libvips-dev libheif-plugin-aomenc
 ```
 
-Add the package to your site's `Package.swift`. Neither package has a release yet, so use `main`:
+Add the package to your site's `Package.swift`, with the same minor version for both:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/Skerry-swift/skerry.git", branch: "main"),
-    .package(url: "https://github.com/Skerry-swift/skerry-images.git", branch: "main"),
+    .package(url: "https://github.com/Skerry-swift/skerry.git", .upToNextMinor(from: "0.1.0")),
+    .package(url: "https://github.com/Skerry-swift/skerry-images.git", .upToNextMinor(from: "0.1.0")),
 ],
 ```
 

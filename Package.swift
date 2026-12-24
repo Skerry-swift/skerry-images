@@ -12,9 +12,9 @@ let package = Package(
         .library(name: "SkerryImages", targets: ["SkerryImages"]),
     ],
     dependencies: [
-        // Skerry has no release yet. To work on both at once:
+        // The Skerry minor version this release is for. To work on both at once:
         // `swift package edit skerry --path ../skerry`.
-        .package(url: "https://github.com/Skerry-swift/skerry.git", branch: "main"),
+        .package(url: "https://github.com/Skerry-swift/skerry.git", .upToNextMinor(from: "0.1.0")),
     ],
     targets: [
         // libvips through pkg-config: `brew install vips`, or `apt install libvips-dev` with
