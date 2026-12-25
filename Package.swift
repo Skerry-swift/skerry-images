@@ -1,4 +1,4 @@
-// swift-tools-version: 6.2
+// swift-tools-version: 6.4
 import PackageDescription
 
 // Image encoding for Skerry with libvips, kept out of the Skerry repository: SwiftPM
@@ -14,7 +14,7 @@ let package = Package(
     dependencies: [
         // The Skerry minor version this release is for. To work on both at once:
         // `swift package edit skerry --path ../skerry`.
-        .package(url: "https://github.com/Skerry-swift/skerry.git", .upToNextMinor(from: "0.1.0")),
+        .package(url: "https://github.com/Skerry-swift/skerry.git", .upToNextMinor(from: "0.2.0")),
     ],
     targets: [
         // libvips through pkg-config: `brew install vips`, or `apt install libvips-dev` with

@@ -22,8 +22,8 @@ Add the package to your site's `Package.swift`, with the same minor version for 
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/Skerry-swift/skerry.git", .upToNextMinor(from: "0.1.0")),
-    .package(url: "https://github.com/Skerry-swift/skerry-images.git", .upToNextMinor(from: "0.1.0")),
+    .package(url: "https://github.com/Skerry-swift/skerry.git", .upToNextMinor(from: "0.2.0")),
+    .package(url: "https://github.com/Skerry-swift/skerry-images.git", .upToNextMinor(from: "0.2.0")),
 ],
 ```
 
